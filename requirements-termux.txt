@@ -1,6 +1,6 @@
 numpy==2.3.2
 pandas==2.3.1
-filelock==3.18.0
+filelock==3.20.3
 distlib==0.4.0
 platformdirs==4.3.8
 python-dateutil==2.9.0.post0
